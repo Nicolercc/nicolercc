@@ -90,12 +90,10 @@ My latest merged pull request in each repo. A [GitHub Action](.github/workflows/
 <!-- shipped:start -->
 | Merged | Repo | Change |
 |---|---|---|
-| 2026-12-04 | [vantage](https://github.com/Nicolercc/vantage) | [Trace each brief as one span tree](https://github.com/Nicolercc/vantage/pull/40) |
+| 2026-12-08 | [vantage](https://github.com/Nicolercc/vantage) | [Observability PR 8: request id in the UI, and cost per brief](https://github.com/Nicolercc/vantage/pull/46) |
 | 2026-11-25 | [portfolio-nr](https://github.com/Nicolercc/portfolio-nr) | [Star map: focus in place](https://github.com/Nicolercc/portfolio-nr/pull/21) |
 | 2026-11-21 | [jt](https://github.com/Nicolercc/jt) | [Never record an alert as sent when macOS didn't deliver it (T1)](https://github.com/Nicolercc/jt/pull/59) |
 | 2026-11-13 | [writelater](https://github.com/Nicolercc/writelater) | [Split ReviewScreen into a controller hook and per-view components](https://github.com/Nicolercc/writelater/pull/14) |
-| 2026-11-12 | [code4kidz](https://github.com/Nicolercc/code4kidz) | [docs: add verified live demo walkthrough](https://github.com/Nicolercc/code4kidz/pull/3) |
-| 2026-06-20 | [Parla](https://github.com/Nicolercc/Parla) | [Learn map polish](https://github.com/Nicolercc/Parla/pull/8) |
 <!-- shipped:end -->
 
 ## Open source
