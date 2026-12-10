@@ -90,9 +90,9 @@ My latest merged pull request in each repo. A [GitHub Action](.github/workflows/
 <!-- shipped:start -->
 | Merged | Repo | Change |
 |---|---|---|
+| 2026-12-09 | [jt](https://github.com/Nicolercc/jt) | [Match real names as whole words in the public-repo check](https://github.com/Nicolercc/jt/pull/61) |
 | 2026-12-08 | [vantage](https://github.com/Nicolercc/vantage) | [Observability PR 8: request id in the UI, and cost per brief](https://github.com/Nicolercc/vantage/pull/46) |
 | 2026-11-25 | [portfolio-nr](https://github.com/Nicolercc/portfolio-nr) | [Star map: focus in place](https://github.com/Nicolercc/portfolio-nr/pull/21) |
-| 2026-11-21 | [jt](https://github.com/Nicolercc/jt) | [Never record an alert as sent when macOS didn't deliver it (T1)](https://github.com/Nicolercc/jt/pull/59) |
 | 2026-11-13 | [writelater](https://github.com/Nicolercc/writelater) | [Split ReviewScreen into a controller hook and per-view components](https://github.com/Nicolercc/writelater/pull/14) |
 <!-- shipped:end -->
 
