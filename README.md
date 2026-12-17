@@ -90,6 +90,7 @@ My latest merged pull request in each repo. A [GitHub Action](.github/workflows/
 <!-- shipped:start -->
 | Merged | Repo | Change |
 |---|---|---|
+| 2026-12-17 | [volunteer-hub](https://github.com/Nicolercc/volunteer-hub) | [Holiday Hands: volunteer sign-up and coordinator scheduling demo](https://github.com/Nicolercc/volunteer-hub/pull/3) |
 | 2026-12-15 | [jt](https://github.com/Nicolercc/jt) | [Neutral defaults: configurable job names, no personal references](https://github.com/Nicolercc/jt/pull/64) |
 | 2026-12-08 | [vantage](https://github.com/Nicolercc/vantage) | [Observability PR 8: request id in the UI, and cost per brief](https://github.com/Nicolercc/vantage/pull/46) |
 | 2026-11-25 | [portfolio-nr](https://github.com/Nicolercc/portfolio-nr) | [Star map: focus in place](https://github.com/Nicolercc/portfolio-nr/pull/21) |
